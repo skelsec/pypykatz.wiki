@@ -2,7 +2,7 @@
 LDAP related commands. 
 
 ## Remarks
-This needs a bit of rework, currently only supporting NTLM login which could be disabled in your domain.
+This needs a bit of rework, currently only supporting password and NTLM login. Latter could be disabled in your domain.
 
 ## Requirements
 Valid LDAP credentials. the ldap command will expect the credentials in the [ConnectionString](https://github.com/skelsec/pypykatz/wiki/connection-string) format.
