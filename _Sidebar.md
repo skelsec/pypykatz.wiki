@@ -9,7 +9,7 @@
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
-  * [users](https://github.com/skelsec/pypykatz/live_users)
+  * [users](https://github.com/skelsec/pypykatz/wiki/live-users)
   * [dpapi](https://github.com/skelsec/pypykatz/live_dpapi)
   
 # Platform-independent commands
