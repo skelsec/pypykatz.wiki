@@ -7,7 +7,7 @@
   * [kerberos](https://github.com/skelsec/pypykatz/live_kerberos)
   * [ldap](https://github.com/skelsec/pypykatz/live_ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
-  * [process](https://github.com/skelsec/pypykatz/live_process)
+  * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
   * [users](https://github.com/skelsec/pypykatz/live_users)
   * [dpapi](https://github.com/skelsec/pypykatz/live_dpapi)
