@@ -16,7 +16,7 @@
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
   * [ldap](https://github.com/skelsec/pypykatz/ldap)
   * [dpapi](https://github.com/skelsec/pypykatz/dpapi)
-  * [registry](https://github.com/skelsec/pypykatz/registry)
+  * [registry](https://github.com/skelsec/pypykatz/wiki/registry)
   * [nt](https://github.com/skelsec/pypykatz/wiki/nt)
   * [lm](https://github.com/skelsec/pypykatz/wiki/lm)
   * [dcc](https://github.com/skelsec/pypykatz/wiki/dcc)
