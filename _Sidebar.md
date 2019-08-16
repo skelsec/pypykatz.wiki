@@ -13,7 +13,7 @@
   * [dpapi](https://github.com/skelsec/pypykatz/live_dpapi)
   
 # Platform-independent commands
-  * [lsa](https://github.com/skelsec/pypykatz/lsa)
+  * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
   * [ldap](https://github.com/skelsec/pypykatz/ldap)
   * [dpapi](https://github.com/skelsec/pypykatz/dpapi)
   * [registry](https://github.com/skelsec/pypykatz/registry)
