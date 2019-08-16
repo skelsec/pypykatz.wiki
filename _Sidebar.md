@@ -1,7 +1,6 @@
 # Home
 * [Wiki](https://github.com/skelsec/pypykatz/wiki)
-  
-  
+
 # Live commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/live---lsa)
   * [kerberos](https://github.com/skelsec/pypykatz/live_kerberos)
