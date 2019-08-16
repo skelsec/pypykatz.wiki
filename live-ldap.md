@@ -2,7 +2,7 @@
 LDAP related commands. 
 
 ## Remarks
-This needs a bit of rework, currently only supporting netNTLM login which could be disabled in your domain.
+This needs a bit of rework, currently only supporting NTLM login which could be disabled in your domain.
 
 ## Requirements
 None
