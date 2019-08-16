@@ -22,3 +22,6 @@
   * [dcc2](https://github.com/skelsec/pypykatz/wiki/dcc2)
   * [gppass](https://github.com/skelsec/pypykatz/wiki/gppass)
   * [sake](https://github.com/skelsec/pypykatz/wiki/sake)
+
+# ConnectionString
+ * [ConnectionString]https://github.com/skelsec/pypykatz/wiki/connection-string
