@@ -24,4 +24,4 @@
   * [sake](https://github.com/skelsec/pypykatz/wiki/sake)
 
 # ConnectionString
- * [ConnectionString]https://github.com/skelsec/pypykatz/wiki/connection-string
+ * [ConnectionString](https://github.com/skelsec/pypykatz/wiki/connection-string)
