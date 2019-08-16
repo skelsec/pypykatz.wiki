@@ -1,0 +1,1 @@
+Subcommands of the LIVE command will use the current machine to perform operations.
