@@ -17,7 +17,7 @@ None
 ## Switches
 * `-o`: Writes the result to a file
 * `-n`: Show negatives. This will print out usernames which do not exist but were in the list
-* `-d`: Writes the TGS to file in KIRBI format
+* `-d`: `Realm` aka domain name
 
 ## Examples
 * `pypykatz kerberos brute 10.10.10.2 -d TEST.corp usernames.txt`: Verifies the usernames from `username.txt` and prints the result to the command line. In this case the `usernames.txt` only contains usernames without the `realm`, as the `-d <realm>` switch was used
