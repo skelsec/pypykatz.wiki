@@ -1,8 +1,11 @@
 ## What it does
-Obtains the credentials / secrets / other info from registry hive files.
+Obtains the credentials / secrets / other info from registry hive files.  
+The windows registry holds *most* valuable secrets spread in three (`SYSTEM` `SAM` `SECURITY` and optionally `SOFTWARE`) hives. The `SYSTEM` hive has the key to decrypt the secrets from the other hives. This means that at least the `SYSTEM` hive file must be supplied to get any meaningful information (`bootkey`). The more hive files you supply the more secrets you will be able to extract.
 
 ## Remarks
-At least the `SYSTEM` hive must be supplied.
+At least the `SYSTEM` hive must be supplied.  
+For a complete dump you will need to supply all three hives mentioned above.  
+If you supply the `SOFTWARE` hive as well you *might* get the default logon user name. Careful, this hive file is usually quite large and it doesn't always have the info.
 
 ## Requirements
 None
