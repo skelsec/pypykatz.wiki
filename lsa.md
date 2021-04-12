@@ -14,9 +14,10 @@ None
 * `rekall` : Uses [rekall](https://github.com/google/rekall) to read various forensics image files and obtains the credentials in the stored LSASS process
 ## Switches
 * `--json` : Switches the output to JSON format, both in STDOUT and in FILE output modes
+* `--grep` or `-g` : Switches the output to a greppable format, both in STDOUT and in FILE output modes
 * `-o` : Write results to file, instead of printing it to STDOUT
 * `-k` : Dumps the kerberos tickets to a given folder.
-* `-d` : Indicates that the input file is in fact a directory to parse ALL files from as minidump files. Allows mass-parsing. `minidump` command only.
+* `-d` : Indicates that the input file is in fact a directory to parse ALL files from as minidump files. Allows mass-parsing. Works with the `minidump` command only.
 * `-r` : Tries to parse all files in all subfolders of the input folder. `minidump` command only.
 * `-e` : If `-d` is active, this switch makes parsing stop on the first error encountered.
 
