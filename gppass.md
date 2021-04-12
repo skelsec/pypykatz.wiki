@@ -5,7 +5,7 @@ Decrypts the `cpassword` value which can be found in some GPO files. Just a help
 Found it useful on some security assessments.
 
 ## Requirements
-You will have to find the encrypted password first.
+You will have to find the encrypted password first. These can be located on the domain controller file share (accessible by everyone) or cached on a domain-joined machine.
 
 ## Subcommands
 None  
