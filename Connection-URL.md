@@ -51,7 +51,7 @@ The examples are using `smb2` protocol, but will work for LDAP by replacing the 
     * `smb2+kerberos-aes://TEST\victim:<AES>@WIN2019AD/?dc=10.10.10.2` AES key is used, can be AES128 or ASE256.
   * SSPI
     * `smb2+sspi-ntlm://10.10.10.2/` (only works on windows) Integrated authentication, this will authenticate you as the current user to the target machine using NTLM auth
-    * `smb2+sspi-kerberos://win2019ad/` (only works on windows) Integrated authentication, this will authenticate you as the current user to the target machine using Kerberos auth. Remember to use the hostname (dns) of the target!
+    * `smb2+sspi-kerberos://TEST\aaaa@win2019ad/` (only works on windows) Integrated authentication, this will authenticate you as the current user to the target machine using Kerberos auth. Remember to use the hostname (dns) of the target!
 
 ### Kerberos
 Kerberos is in itself an authentication protocol BUT we are also using this as a connection spcifier for kerberos related accatcks like `kerberoast` or `s4u` or just fetching a `TGT` or a `TGS`
