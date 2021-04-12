@@ -23,6 +23,9 @@
   * [gppass](https://github.com/skelsec/pypykatz/wiki/gppass)
   * [kerberos](https://github.com/skelsec/pypykatz/wiki/kerberos)
     * [tgt](https://github.com/skelsec/pypykatz/wiki/Kerberos%20TGT%20command)
+    * [tgs](https://github.com/skelsec/pypykatz/wiki/Kerberos-TGS-command)
+
+
 
 # ConnectionString
  * [ConnectionString](https://github.com/skelsec/pypykatz/wiki/connection-string)
