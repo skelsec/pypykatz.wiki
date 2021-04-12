@@ -1,1 +1,24 @@
-a
+## What it does
+Performs the [asreproast](https://www.harmj0y.net/blog/activedirectory/roasting-as-reps/) attack against a list of target usernames.
+
+## Remarks
+The list of users can be in a file (one username per line) or can be set in a command line argument (at the end of the command). You may even mix the two.  
+Important: The expected format is `<user>@<realm>` but you don't need to specify the target users using this format if you with, just the username is enough IF you also supply the `-d <realm>` switch.
+
+## Requirements
+You will need the following things:
+ - IP/Hostname of the Kerberos server (the domain controller)
+ - The `Realm` eg. domain name
+ - A list of usernames (prone to the asreproast attack)
+
+## Subcommands
+None  
+
+## Switches
+* `-o`: Writes the result to a file
+* `-e`: Specifies which encryption type should be requested. Default is RC4 (23)
+* `-d`: `Realm` aka domain name
+
+## Examples
+
+
