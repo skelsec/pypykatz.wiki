@@ -22,6 +22,7 @@
   * [dcc2](https://github.com/skelsec/pypykatz/wiki/dcc2)
   * [gppass](https://github.com/skelsec/pypykatz/wiki/gppass)
   * [kerberos](https://github.com/skelsec/pypykatz/wiki/kerberos)
+    * [tgt](https://github.com/skelsec/pypykatz/wiki/kerberos_tgt)
 
 # ConnectionString
  * [ConnectionString](https://github.com/skelsec/pypykatz/wiki/connection-string)
