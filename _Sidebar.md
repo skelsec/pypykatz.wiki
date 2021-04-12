@@ -33,5 +33,5 @@
 
 
 
-# ConnectionString
- * [ConnectionString](https://github.com/skelsec/pypykatz/wiki/connection-string)
+# ConnectionURL
+ * [ConnectionURL](https://github.com/skelsec/pypykatz/wiki/Connection-URL)
