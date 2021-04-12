@@ -28,6 +28,7 @@
     * [asreproast](https://github.com/skelsec/pypykatz/wiki/Kerberos-asreproast-command)
     * [kerberoast/spnroast](https://github.com/skelsec/pypykatz/wiki/Kerberos-spnroast-command)
     * [s4u](https://github.com/skelsec/pypykatz/wiki/Kerberos-s4u-command)
+    * [keytab](https://github.com/skelsec/pypykatz/wiki/Kerberos-keytab-command)
 
 
 # ConnectionString
