@@ -15,10 +15,10 @@ You will need the following things:
 None  
 
 ## Switches
-* `-o`: Writes the result to a file
+* `-o`: Writes the result tickets to a file, hashcat format
 * `-e`: Specifies which encryption type should be requested. Default is RC4 (23)
 * `-d`: `Realm` aka domain name
 
 ## Examples
-
+`pypykatz kerberos asreproast 10.10.10.2 asreptest@test.corp`: Performs the asreproast attack against user `asreptest@test.corp` and prints the resulting ticket to the command line in hashcat format
 
