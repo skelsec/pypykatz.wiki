@@ -16,4 +16,4 @@ None
 * `-o`: Writes the TGS to file in KIRBI format
 
 ## Examples
-* `pypykatz tgs <kerberos_url>` `srv_http@test.corp`: Fetches the TGS ticket for the SPN `srv_http@test.corp`
+* `pypykatz tgs <kerberos_url> srv_http@test.corp`: Fetches the TGS ticket for the SPN `srv_http@test.corp`
