@@ -24,6 +24,7 @@
   * [kerberos](https://github.com/skelsec/pypykatz/wiki/kerberos)
     * [tgt](https://github.com/skelsec/pypykatz/wiki/Kerberos%20TGT%20command)
     * [tgs](https://github.com/skelsec/pypykatz/wiki/Kerberos-TGS-command)
+    * [brute](https://github.com/skelsec/pypykatz/wiki/Kerberos-brute-command)
 
 
 
