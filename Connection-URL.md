@@ -35,6 +35,7 @@ This section will not expand into explaining each parameters, there will be link
    
 ## Examples
 Please note that this is not an extensive list with all possible protocol/auth method compinations just the minimum to get you accustomed to the format.  
+In the examples below we are authenticating to the Domain controller as the user `victim` with the password `Passw0rd!1` under the domain `TEST.corp`. The DC's IP address is `10.10.10.2` and it's hostname is `WIN2019AD.test.corp`
 
 ### SMB/LDAP:
 The examples are using `smb2` protocol, but will work for LDAP by replacing the `smb2` string with `ldap` or `ldaps`. There are also other SMB protocol specifications available like `smb3` for dialect 3 or `smb` to auto negotiate between smb dialect 2/3. SMBv1 IS NOT SUPPORTED
@@ -44,10 +45,20 @@ The examples are using `smb2` protocol, but will work for LDAP by replacing the 
     * `smb2+ntlm-nt://TEST\victim:f8963568a1ec62a3161d9d6449baba93@10.10.10.2` NT hash of the user's password will be used
   * Kerberos
     * `smb2+kerberos-password://TEST\victim:Passw0rd!1@WIN2019AD/?dc=10.10.10.2` Plaintext password in the URL. Notice that for kerberos auth you will need to use the hostname (or DNS name) of the server and must specify the `dc` parameter that will point to the active directory's IP address or hostname
+    * `smb2+kerberos-pwprompt://TEST\victim@WIN2019AD/?dc=10.10.10.2` Password will be prompted.
     * `smb2+kerberos-nt://TEST\victim:f8963568a1ec62a3161d9d6449baba93@WIN2019AD/?dc=10.10.10.2` NT hash of the user is used for kerberos auth
     * `smb2+kerberos-rc4://TEST\victim:f8963568a1ec62a3161d9d6449baba93@WIN2019AD/?dc=10.10.10.2` RC4 key is used. Same as NT
     * `smb2+kerberos-aes://TEST\victim:<AES>@WIN2019AD/?dc=10.10.10.2` AES key is used, can be AES128 or ASE256.
+  * SSPI
+    * `smb2+sspi-ntlm://10.10.10.2/` (only works on windows) Integrated authentication, this will authenticate you as the current user to the target machine using NTLM auth
+    * `smb2+sspi-kerberos://win2019ad/` (only works on windows) Integrated authentication, this will authenticate you as the current user to the target machine using Kerberos auth. Remember to use the hostname (dns) of the target!
+
 ### Kerberos
 Kerberos is in itself an authentication protocol BUT we are also using this as a connection spcifier for kerberos related accatcks like `kerberoast` or `s4u` or just fetching a `TGT` or a `TGS`
 
-
+  * Password:
+    * `kerberos+password://TEST\victim:Passw0rd!1@10.10.10.2`
+  * NT/RC4:
+    * `kerberos+rc4://TEST\victim:f8963568a1ec62a3161d9d6449baba93@10.10.10.2`
+  * AES:
+    * `kerberos+aes://TEST\victim:<aes_key>@10.10.10.2`
