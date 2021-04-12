@@ -26,6 +26,7 @@
     * [tgs](https://github.com/skelsec/pypykatz/wiki/Kerberos-TGS-command)
     * [brute](https://github.com/skelsec/pypykatz/wiki/Kerberos-brute-command)
     * [asreproast](https://github.com/skelsec/pypykatz/wiki/Kerberos-asreproast-command)
+    * [kerberoast/spnroast](htthttps://github.com/skelsec/pypykatz/wiki/Kerberos-spnroast-command)
 
 
 # ConnectionString
