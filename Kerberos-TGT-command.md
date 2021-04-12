@@ -11,7 +11,7 @@ You will need to have the credentials of the user. This credential can be the `p
 None  
 
 ## Switches
-* `-o`: Write results to file, instead of printing it to STDOUT
+* `-o`: Writes the TGT to file in KIRBI format
 
 ## Examples
 * `pypykatz tgt <kerberos_url>`: Fetches the TGT
