@@ -12,7 +12,7 @@ None
 None
 
 ## Switches
-* `-o`: Writes the masterkeys/backupkeys in a json file.
+None
 
 ## Examples
 * `pypykatz dpapi blob mkf.json blobfile.dat`: Decrypts the blob file. 
