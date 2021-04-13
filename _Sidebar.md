@@ -32,6 +32,7 @@
     * [kirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-kirbi-command)
     * [ccache](https://github.com/skelsec/pypykatz/wiki/Kerberos-CCACHE-command)
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
+    * [prekey](https://github.com/skelsec/pypykatz/wiki/dpapi-prekey-command)
 
 
 
