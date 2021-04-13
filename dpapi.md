@@ -19,22 +19,24 @@ You can find these as files on disk or in the LSASS process' memory.
 ### Decryption process
 Decrypting DPAPI secrets is a multi-step process, the generic process looks like this  
 ```
+ 
                  │
   SID + Password │
       - or -     │
   SID + NT hash  │                                      │
       - or -     │ ────►  prekey +  masterkey file  ───►│
   Registry hive  │                                      │
-      - or -     │                                      │                                       │
-    LSASS dump   │                                      │                       BLOB (file)     │
-                 │                                      │ masterkey      │         - or -       │
-                                                        │   - or -     ──┼──    Securestring    │  ──────────►   Secrets
-               - or -                                   │  backupey      │         - or -       │
-                                                        │                    Credentials (file) │
-            LSASS dump    ────────────────────────────► │                                       │
-                                                        │                                       │
+      - or -     │                                      │                                           │
+    LSASS dump   │                                      │                           BLOB (file)     │
+                 │                                      │     masterkey      │         - or -       │
+                                                        ├────►  - or -     ──┼──    Securestring    │  ────► Secrets
+               - or -                                   │      backupey      │         - or -       │
+                                                        │                        Credentials (file) │
+            LSASS dump    ────────────────────────────► │                                           │
+                                                        │                                           │
                                                         │
                                                         │
+
 ```
 This diagram doesnt show the `VPOL` and `VCRED` files as there is one extra step to be taken.   
 *AS YOU CAN SEE* to get secrets you will need multiple things, just waving one file an expecting things to magically decrypt themselves will not work. 
