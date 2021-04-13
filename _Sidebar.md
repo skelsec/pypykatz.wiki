@@ -44,6 +44,8 @@
     * [client](https://github.com/skelsec/pypykatz/wiki/smb-client-command)
     * [lsassfile](https://github.com/skelsec/pypykatz/wiki/smb-lsassfile-command)
     * [lsassdump](https://github.com/skelsec/pypykatz/wiki/smb-lsassdump-command)
+    * [regfile](https://github.com/skelsec/pypykatz/wiki/smb-regfile-command)
+
 
 
 # ConnectionURL
