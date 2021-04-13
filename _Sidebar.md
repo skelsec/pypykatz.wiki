@@ -36,6 +36,7 @@
     * [minidump](https://github.com/skelsec/pypykatz/wiki/dpapi-minidump-command)
     * [masterkey](https://github.com/skelsec/pypykatz/wiki/dpapi-masterkey-command)
     * [blob](https://github.com/skelsec/pypykatz/wiki/dpapi-blob-command)
+    * [securestring](https://github.com/skelsec/pypykatz/wiki/dpapi-securestring-command)
 
 
 # ConnectionURL
