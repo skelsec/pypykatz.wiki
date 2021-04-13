@@ -41,6 +41,7 @@
     * [vpol](https://github.com/skelsec/pypykatz/wiki/dpapi-vpol-command)
     * [vcred](https://github.com/skelsec/pypykatz/wiki/dpapi-vcred-command)
   * [smb](https://github.com/skelsec/pypykatz/wiki/smb)
+    * [client](https://github.com/skelsec/pypykatz/wiki/smb-client-command)
 
 
 # ConnectionURL
