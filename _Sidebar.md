@@ -46,6 +46,7 @@
     * [lsassdump](https://github.com/skelsec/pypykatz/wiki/smb-lsassdump-command)
     * [regfile](https://github.com/skelsec/pypykatz/wiki/smb-regfile-command)
     * [regdump](https://github.com/skelsec/pypykatz/wiki/smb-regdump-command)
+    * [dcsync](https://github.com/skelsec/pypykatz/wiki/smb-dcsync-command)
 
 
 # ConnectionURL
