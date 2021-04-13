@@ -31,6 +31,10 @@
     * [keytab](https://github.com/skelsec/pypykatz/wiki/Kerberos-keytab-command)
     * [kirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-kirbi-command)
     * [ccache](https://github.com/skelsec/pypykatz/wiki/Kerberos-CCACHE-command)
+  * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
+
+
+
 
 
 # ConnectionURL
