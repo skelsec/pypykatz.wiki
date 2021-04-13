@@ -33,4 +33,4 @@ None
 * `-v`: Verbosity
 
 ## Examples
-
+* `pypykatz smb shareenum 'smb2+ntlm-password://TEST\victim:Passw0rd!1@10.10.10.2'` : Enumerates all shares/folders/files with the maximum depth of 3. Prints results to the command line.
