@@ -37,6 +37,8 @@
     * [masterkey](https://github.com/skelsec/pypykatz/wiki/dpapi-masterkey-command)
     * [blob](https://github.com/skelsec/pypykatz/wiki/dpapi-blob-command)
     * [securestring](https://github.com/skelsec/pypykatz/wiki/dpapi-securestring-command)
+    * [credential](https://github.com/skelsec/pypykatz/wiki/dpapi-credential-command)
+
 
 
 # ConnectionURL
