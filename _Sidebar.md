@@ -48,7 +48,7 @@
     * [regdump](https://github.com/skelsec/pypykatz/wiki/smb-regdump-command)
     * [dcsync](https://github.com/skelsec/pypykatz/wiki/smb-dcsync-command)
     * [secretsdump](https://github.com/skelsec/pypykatz/wiki/smb-secretsdump-command)
-
+    * [shareenum](https://github.com/skelsec/pypykatz/wiki/smb-shareenum-command)
 
 # ConnectionURL
  * [ConnectionURL](https://github.com/skelsec/pypykatz/wiki/Connection-URL)
