@@ -34,7 +34,7 @@
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
     * [prekey](https://github.com/skelsec/pypykatz/wiki/dpapi-prekey-command)
     * [minidump](https://github.com/skelsec/pypykatz/wiki/dpapi-minidump-command)
-
+    * [masterkey](https://github.com/skelsec/pypykatz/wiki/dpapi-masterkey-command)
 
 
 
