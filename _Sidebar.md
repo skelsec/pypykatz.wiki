@@ -38,7 +38,7 @@
     * [blob](https://github.com/skelsec/pypykatz/wiki/dpapi-blob-command)
     * [securestring](https://github.com/skelsec/pypykatz/wiki/dpapi-securestring-command)
     * [credential](https://github.com/skelsec/pypykatz/wiki/dpapi-credential-command)
-
+    * [vpol](https://github.com/skelsec/pypykatz/wiki/dpapi-vpol-command)
 
 
 # ConnectionURL
