@@ -9,6 +9,8 @@
     * [tgt](https://github.com/skelsec/pypykatz/wiki/live-kerberos-tgt-command)
     * [apreq](https://github.com/skelsec/pypykatz/wiki/live-kerberos-apreq-command)
     * [purge](https://github.com/skelsec/pypykatz/wiki/live-kerberos-purge-command)
+    * [sessions](https://github.com/skelsec/pypykatz/wiki/live-kerberos-sessions-command)
+
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
