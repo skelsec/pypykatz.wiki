@@ -10,6 +10,7 @@
     * [apreq](https://github.com/skelsec/pypykatz/wiki/live-kerberos-apreq-command)
     * [purge](https://github.com/skelsec/pypykatz/wiki/live-kerberos-purge-command)
     * [sessions](https://github.com/skelsec/pypykatz/wiki/live-kerberos-sessions-command)
+    * [dump](https://github.com/skelsec/pypykatz/wiki/live-kerberos-dump-command)
 
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
