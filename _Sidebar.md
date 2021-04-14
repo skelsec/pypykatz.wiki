@@ -38,7 +38,7 @@
     * [secretsdump](https://github.com/skelsec/pypykatz/wiki/smb-live-secretsdump-command)
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
-  * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
+
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
