@@ -18,13 +18,9 @@
     * [localgroup](https://github.com/skelsec/pypykatz/wiki/live-smbapi-localgroup-command)
   * [users](https://github.com/skelsec/pypykatz/wiki/live-users)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
-
-
-  * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
-  
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
+  * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
-  
   * [dpapi](https://github.com/skelsec/pypykatz/live_dpapi)
   
 # Platform-independent commands
