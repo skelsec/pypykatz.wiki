@@ -24,4 +24,4 @@ None
 * `-o` or `--outfile` : Writes the secrets to the specified file
 
 ## Examples
-* `pypykatz smb lsassdump win2019ad.test.corp`: Dumps and parses the LSASS file and outputs the results to console.
+* `pypykatz live smb lsassdump win2019ad.test.corp`: Dumps and parses the LSASS file and outputs the results to console.
