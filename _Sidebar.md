@@ -78,7 +78,7 @@
     * [secretsdump](https://github.com/skelsec/pypykatz/wiki/smb-secretsdump-command)
     * [shareenum](https://github.com/skelsec/pypykatz/wiki/smb-shareenum-command)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/ldap)
-
+    * [client](https://github.com/skelsec/pypykatz/wiki/ldap-client-command)
 
 # ConnectionURL
  * [ConnectionURL](https://github.com/skelsec/pypykatz/wiki/Connection-URL)
