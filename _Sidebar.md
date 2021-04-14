@@ -21,7 +21,7 @@
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
-  * [dpapi](https://github.com/skelsec/pypykatz/live_dpapi)
+  * [dpapi](https://github.com/skelsec/pypykatz/wiki/live-dpapi)
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
