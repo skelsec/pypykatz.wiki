@@ -3,7 +3,7 @@
 
 # Live commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/live---lsa)
-  * [kerberos](https://github.com/skelsec/pypykatz/live_kerberos)
+  * [kerberos](https://github.com/skelsec/pypykatz/wiki/live-kerberos)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
