@@ -30,6 +30,7 @@
     * [securestringfile](https://github.com/skelsec/pypykatz/wiki/live-dpapi-securestringfile-command)
     * [wifi](https://github.com/skelsec/pypykatz/wiki/live-dpapi-wifi-command)
   * [smb](https://github.com/skelsec/pypykatz/wiki/live-smb)
+    * [client](https://github.com/skelsec/pypykatz/wiki/live-smb-client-command)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
   
