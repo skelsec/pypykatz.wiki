@@ -2,7 +2,7 @@
 Spawns an interactive SMB client using the current user's context.
 
 ## Remarks
-None
+You may choose to supply additional commands after the hostname. These commands will be performed sequentially against the target.
 
 ## Requirements
 None
