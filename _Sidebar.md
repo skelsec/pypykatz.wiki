@@ -22,6 +22,7 @@
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/live-dpapi)
     * [keys](https://github.com/skelsec/pypykatz/wiki/live-dpapi-keys-command)
     * [vpol](https://github.com/skelsec/pypykatz/wiki/live-dpapi-vpol-command)
+    * [vcred](https://github.com/skelsec/pypykatz/wiki/live-dpapi-vcred-command)
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
