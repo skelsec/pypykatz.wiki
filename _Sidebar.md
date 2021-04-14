@@ -4,6 +4,7 @@
 # Live commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/live---lsa)
   * [kerberos](https://github.com/skelsec/pypykatz/wiki/live-kerberos)
+    * [currentluid](https://github.com/skelsec/pypykatz/wiki/live-kerberos-currentluid-command)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
