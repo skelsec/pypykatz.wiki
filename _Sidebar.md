@@ -25,9 +25,9 @@
     * [vcred](https://github.com/skelsec/pypykatz/wiki/live-dpapi-vcred-command)
     * [cred](https://github.com/skelsec/pypykatz/wiki/live-dpapi-cred-command)
     * [blob](https://github.com/skelsec/pypykatz/wiki/live-dpapi-blob-command)
-    * [blob](https://github.com/skelsec/pypykatz/wiki/live-dpapi-blobfile-command)
+    * [blobfile](https://github.com/skelsec/pypykatz/wiki/live-dpapi-blobfile-command)
     * [securestring](https://github.com/skelsec/pypykatz/wiki/live-dpapi-securestring-command)
-
+    * [securestringfile](https://github.com/skelsec/pypykatz/wiki/live-dpapi-securestringfile-command)
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
