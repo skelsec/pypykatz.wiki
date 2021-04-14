@@ -1,11 +1,11 @@
 ## What it does
-Obtains the TGT (ticket-granting-ticket) for a given user.
+Obtains the TGT (ticket-granting-ticket) for the current user.
 
 ## Remarks
 None
 
 ## Requirements
-You will need to have the credentials of the user. This credential can be the `password` or `NT hash` or secret key `RC4`/`AES128`/`AES256`
+None
 
 ## Subcommands
 None  
@@ -14,4 +14,4 @@ None
 * `-o`: Writes the TGT to file in KIRBI format
 
 ## Examples
-* `pypykatz tgt <kerberos_url>`: Fetches the TGT
+* `pypykatz live kerberos tgt`: Fetches the TGT for the current user
