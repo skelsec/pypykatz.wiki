@@ -19,9 +19,9 @@
   * [users](https://github.com/skelsec/pypykatz/wiki/live-users)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
+  * [dpapi](https://github.com/skelsec/pypykatz/wiki/live-dpapi)
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
-  * [dpapi](https://github.com/skelsec/pypykatz/wiki/live-dpapi)
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
