@@ -41,7 +41,6 @@
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
-  * [dpapi](https://github.com/skelsec/pypykatz/dpapi)
   * [registry](https://github.com/skelsec/pypykatz/wiki/registry)
   * [crypto](https://github.com/skelsec/pypykatz/wiki/crypto)
     * [nt](https://github.com/skelsec/pypykatz/wiki/nt)
