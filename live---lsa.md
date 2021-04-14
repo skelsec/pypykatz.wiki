@@ -5,14 +5,19 @@ Obtains the credentials stored in the LSASS.exe process.
 By default this command doesn't dump the kerberos tickets, you will need to supply `-k` switch and provide a directory.
 
 ## Requirements
-Administrative privileges, OR a user account that has SE_DEBUG enabled.
+Administrative privileges, OR a user account that has SE_DEBUG privilege enabled.
 
 ## Subcommands
 None  
+
 ## Switches
 * `--json` : Switches the output to JSON format, both in STDOUT and in FILE output modes
-* `-o`: Write results to file, instead of printing it to STDOUT
-* `-k`: Dumps the kerberos tickets to a given folder.
+* `--grep` or `-g` : Switches the output to a greppable format, both in STDOUT and in FILE output modes
+* `-o` : Write results to file, instead of printing it to STDOUT
+* `-k` : Dumps the kerberos tickets to a given folder.
+* `--method` : Selects which method to be used when opening the LSASS process. `handledup` is more stealthy but will not always work.
+* `-p` : Specifies which LSASS packages to parse. Default: `all` 
+
 
 ## Examples
 * `pypykatz live lsa`: Prints all credentials to STDOUT
