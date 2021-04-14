@@ -1,0 +1,1 @@
+The subcommands of smbapi provide SMB operations like share/session/localgroup enumeration using the Windows API.
