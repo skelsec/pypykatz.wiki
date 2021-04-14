@@ -34,6 +34,8 @@
     * [shareenum](https://github.com/skelsec/pypykatz/wiki/live-smb-shareenum-command)
     * [lsassdump](https://github.com/skelsec/pypykatz/wiki/live-smb-lsassdump-command)
     * [regdump](https://github.com/skelsec/pypykatz/wiki/live-smb-regdump-command)
+    * [dcsync](https://github.com/skelsec/pypykatz/wiki/live-smb-dcsync-command)
+
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
