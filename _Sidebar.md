@@ -15,6 +15,7 @@
   * [smbapi](https://github.com/skelsec/pypykatz/wiki/smbapi)
     * [share](https://github.com/skelsec/pypykatz/wiki/live-smbapi-share-command)
     * [session](https://github.com/skelsec/pypykatz/wiki/live-smbapi-session-command)
+    * [localgroup](https://github.com/skelsec/pypykatz/wiki/live-smbapi-localgroup-command)
 
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
