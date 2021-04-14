@@ -32,6 +32,8 @@
   * [smb](https://github.com/skelsec/pypykatz/wiki/live-smb)
     * [client](https://github.com/skelsec/pypykatz/wiki/live-smb-client-command)
     * [shareenum](https://github.com/skelsec/pypykatz/wiki/live-smb-shareenum-command)
+    * [lsassdump](https://github.com/skelsec/pypykatz/wiki/live-smb-lsassdump-command)
+
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [registry](https://github.com/skelsec/pypykatz/wiki/live-registry)
   
