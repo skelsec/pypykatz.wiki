@@ -41,7 +41,6 @@
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
-  * [ldap](https://github.com/skelsec/pypykatz/wiki/ldap)
   * [dpapi](https://github.com/skelsec/pypykatz/dpapi)
   * [registry](https://github.com/skelsec/pypykatz/wiki/registry)
   * [crypto](https://github.com/skelsec/pypykatz/wiki/crypto)
@@ -78,6 +77,8 @@
     * [dcsync](https://github.com/skelsec/pypykatz/wiki/smb-dcsync-command)
     * [secretsdump](https://github.com/skelsec/pypykatz/wiki/smb-secretsdump-command)
     * [shareenum](https://github.com/skelsec/pypykatz/wiki/smb-shareenum-command)
+  * [ldap](https://github.com/skelsec/pypykatz/wiki/ldap)
+
 
 # ConnectionURL
  * [ConnectionURL](https://github.com/skelsec/pypykatz/wiki/Connection-URL)
