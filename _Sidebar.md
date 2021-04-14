@@ -5,6 +5,9 @@
   * [lsa](https://github.com/skelsec/pypykatz/wiki/live---lsa)
   * [kerberos](https://github.com/skelsec/pypykatz/wiki/live-kerberos)
     * [currentluid](https://github.com/skelsec/pypykatz/wiki/live-kerberos-currentluid-command)
+    * [roast](https://github.com/skelsec/pypykatz/wiki/kerberos-live-roast-command)
+    * [tgt](https://github.com/skelsec/pypykatz/wiki/live-kerberos-tgt-command)
+
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
   * [process](https://github.com/skelsec/pypykatz/wiki/live-process)
