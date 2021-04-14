@@ -20,6 +20,7 @@ None
 * `-d` : Indicates that the input file is in fact a directory to parse ALL files from as minidump files. Allows mass-parsing. Works with the `minidump` command only.
 * `-r` : Tries to parse all files in all subfolders of the input folder. `minidump` command only.
 * `-e` : If `-d` is active, this switch makes parsing stop on the first error encountered.
+* `-p` : Specifies which LSASS packages to parse. Default: `all`
 
 ## Examples
 * `pypykatz lsa minidump <input_file>` : Parses the input minidump file and prints all credentials to STDOUT
