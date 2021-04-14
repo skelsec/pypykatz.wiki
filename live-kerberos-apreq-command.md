@@ -1,11 +1,11 @@
 ## What it does
-Obtains the TGT (ticket-granting-ticket) for the current user.
+Obtains the TGS ticket and session key in APREQ format for a given service using the current user.
 
 ## Remarks
 None
 
 ## Requirements
-None
+* the SPN string for the target service
 
 ## Subcommands
 None  
@@ -14,4 +14,4 @@ None
 * `-o`: Writes the TGT to file in KIRBI format
 
 ## Examples
-* `pypykatz live kerberos tgt`: Fetches the TGT for the current user
+* `pypykatz live kerberos apreq HOST/win2019AD@TEST.corp`: Fetches a APREQ for the service `HOST/win2019AD@TEST.corp` 
