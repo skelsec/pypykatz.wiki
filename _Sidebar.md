@@ -8,7 +8,7 @@
     * [roast](https://github.com/skelsec/pypykatz/wiki/kerberos-live-roast-command)
     * [tgt](https://github.com/skelsec/pypykatz/wiki/live-kerberos-tgt-command)
     * [apreq](https://github.com/skelsec/pypykatz/wiki/live-kerberos-apreq-command)
-
+    * [purge](https://github.com/skelsec/pypykatz/wiki/live-kerberos-purge-command)
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
