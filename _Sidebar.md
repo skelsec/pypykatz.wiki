@@ -13,7 +13,7 @@
     * [dump](https://github.com/skelsec/pypykatz/wiki/live-kerberos-dump-command)
     * [triage](https://github.com/skelsec/pypykatz/wiki/live-kerberos-triage-command)
   * [smbapi](https://github.com/skelsec/pypykatz/wiki/smbapi)
-
+    * [share](https://github.com/skelsec/pypykatz/wiki/live-smbapi-share-command)
 
   * [ldap](https://github.com/skelsec/pypykatz/wiki/live-ldap)
   * [token](https://github.com/skelsec/pypykatz/wiki/live-token)
