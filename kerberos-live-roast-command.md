@@ -11,7 +11,7 @@ The command must be executed on a domain-joined machine with the context of a do
 None  
 
 ## Switches
-* `-o`: Writes the TGT to file in KIRBI format
+* `-o`: Writes the TGS to file in hashcat format
 
 ## Examples
 * `pypykatz live kerberos roast`: Performs kerberoast
