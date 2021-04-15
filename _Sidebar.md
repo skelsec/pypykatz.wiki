@@ -53,7 +53,7 @@
     * [tgs](https://github.com/skelsec/pypykatz/wiki/Kerberos-TGS-command)
     * [brute](https://github.com/skelsec/pypykatz/wiki/Kerberos-brute-command)
     * [asreproast](https://github.com/skelsec/pypykatz/wiki/Kerberos-asreproast-command)
-    * [kerberoast/spnroast](https://github.com/skelsec/pypykatz/wiki/Kerberos-spnroast-command)
+    * [spnroast (aka. kerberoast)](https://github.com/skelsec/pypykatz/wiki/Kerberos-spnroast-command)
     * [s4u](https://github.com/skelsec/pypykatz/wiki/Kerberos-s4u-command)
     * [keytab](https://github.com/skelsec/pypykatz/wiki/Kerberos-keytab-command)
     * [kirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-kirbi-command)
