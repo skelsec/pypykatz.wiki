@@ -10,6 +10,7 @@ You will need the following things:
  - IP/Hostname of the Kerberos server (the domain controller)
  - The `Realm` eg. domain name
  - A list of usernames (prone to the asreproast attack)
+ - Instead of targets and realm you can use LDAP connection string to load the targets automatically
 
 ## Subcommands
 None  
@@ -17,7 +18,10 @@ None
 ## Switches
 * `-o`: Writes the result tickets to a file, hashcat format
 * `-e`: Specifies which encryption type should be requested. Default is RC4 (23)
-* `-d`: `Realm` aka domain name
+* `-d`: `Realm` aka domain name, only used when targets are set from file.
+* `-t` or `--targets`: Targets to be loaded from file or as SPN string, or just username if `-d` is set.
+* `-l` or `--ldap`: LDAP URL in ConnectionURL format. This will fetch the targets from the DC via LDAP.
+* `target`: The IP address or hostname of the DC
 
 ## Examples
 * `pypykatz kerberos asreproast 10.10.10.2 asreptest@test.corp`: Performs the asreproast attack against user `asreptest@test.corp` and prints the resulting ticket to the command line in hashcat format
