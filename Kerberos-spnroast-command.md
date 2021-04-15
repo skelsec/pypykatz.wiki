@@ -9,6 +9,7 @@ Important: The expected format is `<user>@<realm>` but you don't need to specify
 You will need the following things:
  - Credentials of the user. This credential can be the `password` or `NT hash` or secret key `RC4`/`AES128`/`AES256`
  - A list of usernames prone to spnroast attack
+ - Instead of targets and realm you can use LDAP connection string to load the targets automatically
 
 ## Subcommands
 None  
@@ -17,6 +18,9 @@ None
 * `-o`: Writes the result to a file
 * `-d`: `Realm` aka domain name
 * `-e`: Specifies which encryption type should be requested. Default is RC4 (23)
+* `-t` or `--targets`: Targets to be loaded from file or as SPN string, or just username if `-d` is set.
+* `-l` or `--ldap`: LDAP URL in ConnectionURL format. This will fetch the targets from the DC via LDAP.
+* `url` : Kerberos URL in ConnectionURL format.
 
 ## Examples
 * `pypykatz kerberos spnroast 'kerberos+password://TEST\victim:Passw0rd!1@10.10.10.2' srv_http@test.corp`: Performs the kerberoast attack against user `srv_http@test.corp`. Output will be printed to console in hashcat format
