@@ -14,6 +14,7 @@ None
 
 ## Switches
 * `-o`: Writes the TGS to file in KIRBI format
+* `-e` `--etype`: Specifies the requested cipher tpye for ticket encryption. Accepted values: 23, 17, 18
 
 ## Examples
 * `pypykatz tgs <kerberos_url> srv_http@test.corp`: Fetches the TGS ticket for the SPN `srv_http@test.corp`
