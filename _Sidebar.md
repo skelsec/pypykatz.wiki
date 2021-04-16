@@ -41,6 +41,7 @@
   
 # Platform-independent commands
   * [lsa](https://github.com/skelsec/pypykatz/wiki/lsa)
+    * [minidump](https://github.com/skelsec/pypykatz/wiki/lsa-minidump-command)
   * [registry](https://github.com/skelsec/pypykatz/wiki/registry)
   * [crypto](https://github.com/skelsec/pypykatz/wiki/crypto)
     * [nt](https://github.com/skelsec/pypykatz/wiki/nt)
