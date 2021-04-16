@@ -5,7 +5,7 @@ List tickets in a CCACHE file
 None
 
 ## Requirements
-A CCACHE FILE
+CCACHE file
 
 ## Subcommands
 None
