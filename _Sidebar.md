@@ -60,6 +60,8 @@
     * [kirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-kirbi-command)
     * [ccache](https://github.com/skelsec/pypykatz/wiki/Kerberos-CCACHE-command)
       * [list](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-list-command)
+      * [del](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-del-command)
+
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
     * [prekey](https://github.com/skelsec/pypykatz/wiki/dpapi-prekey-command)
     * [minidump](https://github.com/skelsec/pypykatz/wiki/dpapi-minidump-command)
