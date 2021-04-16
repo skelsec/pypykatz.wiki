@@ -6,7 +6,7 @@ None
 
 ## Requirements
 You will need the following things:
- - The keytab file. Sometimes you can find those on the domain controller NTLOGON share for some reason.
+ - The keytab file. Sometimes you can find those on the domain controller NETLOGON share for some reason.
 
 ## Subcommands
 None  
