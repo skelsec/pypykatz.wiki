@@ -2,7 +2,7 @@
 Spawns an interactive SMB client.  
 
 ## Remarks
-None
+The client can be non-interactive if command(s) are supplied after the connection URL. It also supports dropping back to interactive mode if the special command `i` is supplied.
 
 ## Requirements
 A working SMB connection URL
