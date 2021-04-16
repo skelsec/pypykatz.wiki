@@ -61,6 +61,8 @@
     * [ccache](https://github.com/skelsec/pypykatz/wiki/Kerberos-CCACHE-command)
       * [list](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-list-command)
       * [del](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-del-command)
+      * [roast](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-roast-command)
+
 
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
     * [prekey](https://github.com/skelsec/pypykatz/wiki/dpapi-prekey-command)
