@@ -63,8 +63,7 @@
       * [del](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-del-command)
       * [roast](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-roast-command)
       * [loadkirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-loadkirbi-command)
-
-
+      * [exportkirbi](https://github.com/skelsec/pypykatz/wiki/Kerberos-ccache-exportkirbi-command)
   * [dpapi](https://github.com/skelsec/pypykatz/wiki/dpapi)
     * [prekey](https://github.com/skelsec/pypykatz/wiki/dpapi-prekey-command)
     * [minidump](https://github.com/skelsec/pypykatz/wiki/dpapi-minidump-command)
